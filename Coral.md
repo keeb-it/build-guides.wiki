@@ -13,7 +13,7 @@ Most components i.e., diodes, hot-swap sockets, etc., come pre-solder except [ro
 > **NOTE** - If your kit comes with a pre-solder rotary, then you can skip this step.
 
 
-Rotary Encoder is an exception to pre-soldered components. To solder the rotary, insert three pins facing the right side and solder the pins on the back.
+Rotary Encoder is an exception to pre-soldered components. To solder the rotary, insert three pins facing the right side and solder the pins on the back. _Keep in mind that for both halves you have to put three pins side facing the right_.
 
 | Rotary placement | Soldering the pins |
 | ---------------- | ------------------ |
