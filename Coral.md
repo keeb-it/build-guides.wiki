@@ -52,4 +52,12 @@ Finally, pop in all the switches, keycaps, and rotary knobs. Now you are good to
 
 ## Firmware
 
-The board uses [Waveshare rp2040-zero](https://www.waveshare.com/wiki/RP2040-Zero) and runs on [QMK](https://docs.qmk.fm/#/). [Vial](https://get.vial.today/) support is also present.
+The board uses [Waveshare rp2040-zero](https://www.waveshare.com/wiki/RP2040-Zero) and runs on [QMK](https://docs.qmk.fm/#/). [Vial](https://get.vial.today/) support is also present. Firmware for QMK and Vial will be upstreamed soon, until then you can find the firmware in the below links
+
+### QMK
+
+https://github.com/keeb-it/qmk_firmware/tree/coral/keyboards/keebit/coral
+
+### Vial
+
+https://github.com/keeb-it/vial-qmk/tree/coral/keyboards/keebit/coral
