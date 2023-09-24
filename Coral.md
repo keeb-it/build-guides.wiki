@@ -6,7 +6,8 @@ This is the build guide for Coral.
 
 #### Diodes, HotSwap Sockets, etc.,
 
-Most components i.e., diodes, hot-swap sockets, etc., come pre-solder except [rotary encoder](#rotary-encoder). So you don't have to worry about soldering all the components. If you want to learn how to solder, you can watch Joe Scotto's video on how to solder the usual keyboard components guide https://youtu.be/cLz7wpwAEoI?si=Id4ThiuthMBdRIpq&t=68
+Most components i.e., diodes, hot-swap sockets, etc., come pre-solder except [rotary encoder](#rotary-encoder). So you don't have to worry about soldering all the components. If you want to learn how to solder, you can watch Joe Scotto's video on how to solder the usual keyboard components 
+- https://youtu.be/cLz7wpwAEoI?si=Id4ThiuthMBdRIpq&t=68
 
 #### Rotary Encoder
 
