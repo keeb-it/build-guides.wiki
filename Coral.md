@@ -45,7 +45,7 @@ Now put the plate on the case; it will sit over the screw pillars. Make sure the
 
 ![plate-in-case](https://github.com/keeb-it/build-guides/assets/24727447/c7766695-36ed-4a8b-bfd0-1aef74be3d8e)
 
-Align the holes of the acrylic cover with the brass spacers and screw them together.
+Align the holes of the acrylic cover with the brass spacers and screw them together with 8mm M2 screws.
 
 ![acrylic-cover](https://github.com/keeb-it/build-guides/assets/24727447/8218e809-790d-435f-b0fa-92b8d425d897)
 
