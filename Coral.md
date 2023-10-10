@@ -1,5 +1,7 @@
 This is the build guide for Coral.
 
+![Coral | Split Keyboard powered by RP2040-Zero](https://github.com/keeb-it/build-guides/assets/24727447/d73eba98-1507-43d7-8015-42daecd5f762)
+
 ## Assembly
 
 ### Soldering
