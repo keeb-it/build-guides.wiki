@@ -4,6 +4,11 @@
 
 ## Introduction
 
+Here is an overview of where and on which side each component needs to be soldered (click on the image to see a larger version).
+
+Schematics - pdf link
+PCB - pdf link
+
 ## Diodes
 
 ## Shift Registers
