@@ -77,7 +77,7 @@ You can use an old toothbrush and some isopropanol to clean it from flux residue
 
 Now the PCB is ready. You can flash the firmware to test the PCB and see if anything is wrong.
 
-Wired - QMK or Vial\
+Wired - [QMK](https://github.com/keeb-it/qmk_firmware/tree/hammer40/keyboards/keebit/hammer40) or Vial\
 Wireless - [ZMK](https://github.com/keeb-it/zmk-config-hammer40/) 
 
 ## Case and Plate
