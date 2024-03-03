@@ -6,8 +6,7 @@
 
 Here is an overview of where and on which side each component needs to be soldered (click on the image to see a larger version).
 
-Schematics - pdf link
-
+Schematics - pdf link\
 PCB - pdf link
 
 ## Diodes
@@ -36,6 +35,8 @@ Reheat the solder, and carefully place the shift register; aligning all the legs
 
 ## Hotswap sockets
 
+> TIP: You can skip this if you want to test the board first.
+
 You can apply the same technique as used for the diodes: Apply some solder on one of the pads first.
 
 Then place the switch socket. Be careful to not cover the middle hole while placing the socket otherwise, the switches won't go in.
@@ -48,13 +49,36 @@ Now solder the second pad.
 
 ## Reset Button
 
+Note about the bottom pad
+
+## Pin Sockets
+
+## MCU Pins
+
+wired - xiao nrf52840
+
+wireless - xiao rp2040
+
+## Battery pads
+
 ## Rotary Encoder
+
+Insert the rotary encoder in the middle. Make sure the set of pins is in the correct position.
+
+Solder the 5 pins.
+
+Optionally, bend the stabilizer pins.
 
 ## Cleaning
 
 You can use an old toothbrush and some isopropanol to clean it from flux residues.
 
 ## Firmware
+
+Now the PCB is ready. You can flash the firmware to test the PCB and see if anything is wrong.
+
+Wired - QMK or Vial\
+Wireless - [ZMK](https://github.com/keeb-it/zmk-config-hammer40/) 
 
 ## Case and Plate
 
