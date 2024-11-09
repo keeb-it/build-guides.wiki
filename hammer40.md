@@ -1,4 +1,6 @@
-# Hammer40 Build Guide
+# Build Guide
+
+This is the build guide for hammer40 - 40% Wireless Ortholinear Keyboard
 
 ![hammer40_top](https://github.com/user-attachments/assets/bef4a74a-2288-4313-9e2a-a6953ba2c3bd)
 
