@@ -1,0 +1,1 @@
+This is the build guide for acorn pro ‐ 40% Wireless Split Keyboard (Modified Corne v3)!
