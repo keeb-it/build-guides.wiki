@@ -12,9 +12,9 @@ This is the build guide for acorn pro ‐ 40% Wireless Split Keyboard (Modified 
 
 > TIP = To solder [SMD diodes](https://www.diodes.com/assets/Datasheets/BAV16W_1N4148W.pdf), fine-tip tweezers are recommended as diodes are very small in size.
 
-Diode have specific marking to know about the orientation. Side with the `|` mark needs to be aligned with the `▷∣` mark on the PCB. 
+The diode has specific markings to indicate its orientation. The side with the `|` mark needs to be aligned with the `▷∣` mark on the PCB. 
 
-| Without Diode | Without |
+| Without Diode | With Diode |
 |---|---|
 | ![image](https://github.com/user-attachments/assets/30d24cb0-7f87-4b31-80cf-8bedcc638b9c) | ![image](https://github.com/user-attachments/assets/9ac42326-639a-4542-b8ed-61653750cfc6) |
 
@@ -24,9 +24,9 @@ Diode have specific marking to know about the orientation. Side with the `|` mar
 
 2. Hold the diode in the correct orientation with the tweezers. Heat the soldered pad, and place the diode firmly on the solder pad so that the pad and leg are welded together.
 
-> TIP = If solder is sticking to the iron or not flowing properly, then put a small amount of flux over the pad to remove and prevent it from further oxidation.
+> TIP = If solder is sticking to the iron or not flowing properly, then put a small amount of flux over the pad to remove oxidation and prevent it from further oxidation.
 
-3. Make sure the diode is sitting flushed on the PCB, if not gently press the diode with a tweezer the heat the pad to make it go flush.
+3. Make sure the diode is sitting flushed on the PCB; if not then gently press the diode with a tweezer to heat the pad to make it go flush.
 
 4. Repeat the soldering with the other pad/leg.
 
@@ -34,7 +34,7 @@ Diode have specific marking to know about the orientation. Side with the `|` mar
 
 ### Hotswap Sockets
 
-PCB supports both MX and Choc; you can choose from either of them but it is possible to solder both types of sockets on the same PCB.
+PCB supports both MX and Choc hotswap sockets; you can choose from either but it is possible to solder both types of sockets on the same PCB.
 
 ### Power Switch
 
