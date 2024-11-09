@@ -20,7 +20,9 @@ The diode has specific markings to indicate its orientation. The side with the `
 
 <a id="soldering-technique" href="#" />
 
-1. Apply solder to one of the pads.
+#### Steps
+
+1. Apply solder to one of the diode's pads on the PCB.
 
 2. Hold the diode in the correct orientation with the tweezers. Heat the soldered pad, and place the diode firmly on the solder pad so that the pad and leg are welded together.
 
@@ -37,6 +39,12 @@ The diode has specific markings to indicate its orientation. The side with the `
 PCB supports both MX and Choc hotswap sockets so you can choose either but it is possible to solder both types of sockets on the same PCB.
 
 ### Power Switch
+
+The power switch is located adjacent to nice!view headers. Pulling the switch handle down will power it ON.
+
+| Without Switch | With Switch |
+|---|---|
+| ![image](https://github.com/user-attachments/assets/19b56040-f2f0-4077-8d27-40dca7c5cb09) | ![image](https://github.com/user-attachments/assets/cb11b39b-45fb-4961-a2cd-6491ff367758) |
 
 ### nice!view/OLED Headers
 
