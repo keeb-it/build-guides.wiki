@@ -1,3 +1,4 @@
 Welcome to the build-guides wiki!
 
-* [Coral](./coral)
+* [coral](./coral)
+* [hammer40](./hammer40)
