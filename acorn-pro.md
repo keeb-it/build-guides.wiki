@@ -18,7 +18,7 @@ The diode has specific markings to indicate its orientation. The side with the `
 |---|---|
 | ![image](https://github.com/user-attachments/assets/30d24cb0-7f87-4b31-80cf-8bedcc638b9c) | ![image](https://github.com/user-attachments/assets/9ac42326-639a-4542-b8ed-61653750cfc6) |
 
-<h4 id="soldering-technique" href="#soldering-technique" >Steps</h4>
+#### [Steps](#diodes-steps)
 
 1. Apply solder to one of the diode's pads on the PCB.
 
