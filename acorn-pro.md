@@ -34,7 +34,7 @@ The diode has specific markings to indicate its orientation. The side with the `
 
 ### Hotswap Sockets
 
-PCB supports both MX and Choc hotswap sockets so you can chooseeither but it is possible to solder both types of sockets on the same PCB.
+PCB supports both MX and Choc hotswap sockets so you can choose either but it is possible to solder both types of sockets on the same PCB.
 
 ### Power Switch
 
