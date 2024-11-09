@@ -1,5 +1,7 @@
 # Hammer40 Build Guide
 
+![hammer40_top](https://github.com/user-attachments/assets/bef4a74a-2288-4313-9e2a-a6953ba2c3bd)
+
 ## Parts
 
 ## Introduction
