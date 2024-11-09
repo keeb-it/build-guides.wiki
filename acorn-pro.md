@@ -2,7 +2,7 @@ This is the build guide for acorn pro ‐ 40% Wireless Split Keyboard (Modified 
 
 ## Assembly
 
-> tl;dr - Watch [this video](https://youtu.be/cLz7wpwAEoI?t=111&si=Fss1k_BZ17_MtEnE) to know how to solder diodes and hotswap sockets and skip to [next section](#Power Switch)
+> tl;dr - Watch [this video](https://youtu.be/cLz7wpwAEoI?t=111&si=Fss1k_BZ17_MtEnE) to know how to solder diodes and hotswap sockets and skip to ![next section](#Power Switch)
 
 ### Diodes
 
