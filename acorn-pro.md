@@ -36,6 +36,10 @@ The diode has specific markings to indicate its orientation. The side with the `
 
 PCB supports both MX and Choc hotswap sockets so you can choose either but it is possible to solder both types of sockets on the same PCB.
 
+| Without Switch | With Switch |
+|---|---|
+|   |   |
+
 ### Power Switch
 
 The power switch is located adjacent to nice!view headers. Pulling the switch handle down will power it ON.
