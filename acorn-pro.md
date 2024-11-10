@@ -42,7 +42,7 @@ The PCB supports MX and Choc hotswap sockets so you can choose either. However, 
 |---|---|
 | ![image](https://github.com/user-attachments/assets/6ffc975b-0c63-4143-b33d-28f8d7345f05) | ![image](https://github.com/user-attachments/assets/601a2181-9e29-4f11-89ed-31b95233e447) |
 
-Repeat the [soldering steps](#soldering-steps) you learned from the previous section to solder all the hotswap sockets; 42 in total.
+> Repeat the [soldering steps](#soldering-steps) you learned from the previous section to solder all the hotswap sockets; 42 in total.
 
 ### Power Switch
 
@@ -52,13 +52,31 @@ The power switch is located adjacent to nice!view headers. Pulling the switch ha
 |---|---|
 | ![image](https://github.com/user-attachments/assets/19b56040-f2f0-4077-8d27-40dca7c5cb09) | ![image](https://github.com/user-attachments/assets/cb11b39b-45fb-4961-a2cd-6491ff367758) |
 
-Repeat the [soldering steps](#soldering-steps) you learned from the previous section. First solder the 4 mounting legs on the side, then 3 contact legs for power on and off.
+> Repeat the [soldering steps](#soldering-steps) you learned from the previous section. 
+
+1. First solder one of the 4 mounting legs on the side to make it stable.
+2. Then solder reset of the mounting legs. Make sure the switch is sitting flushed.
+3. Finally solder the 3 contact legs for power on and off.
+
+### MCU
+
+| Without MCU | With MCU |
+|---|---|
+|  |  |
 
 ### nice!view/OLED Headers
+
+The PCB has support for [basic I2C OLED display](https://www.aliexpress.com/item/32672229793.html) and [nice!view](https://nicekeyboards.com/nice-view/).
+
+>  _OLED displays are the default_ due to the pinout on PCB being based on I2C but for nice!view, more firmware configuration is needed to change the I2C pinout to SPI.
 
 | Without Socket Header | With Socket Header |
 |---|---|
 | ![image](https://github.com/user-attachments/assets/4f08f87d-6dd4-46e0-adee-4f316d1ba125) | ![image](https://github.com/user-attachments/assets/0313deff-ed3f-4845-a0c2-18ddf5884e71) |
+
+1. First place the _2.54mm pitch 5-pin_ socket header from the top and tape it using masking/painters/kapton tape.
+2. Now solder the header pins from the back; one by one.
+2. Optionally, solder 2 x 2k-2.2k R805 Resistors below headers if you want to use OLED. Leave them if you want to use nice!view.
 
 ### TRRS Connector
 
@@ -71,7 +89,5 @@ Repeat the [soldering steps](#soldering-steps) you learned from the previous sec
 | Without Reset Switch | With Reset Switch |
 |---|---|
 |  |  |
-
-### MCU
 
 # Firmware
