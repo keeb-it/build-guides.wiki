@@ -52,6 +52,8 @@ The power switch is located adjacent to nice!view headers. Pulling the switch ha
 |---|---|
 | ![image](https://github.com/user-attachments/assets/19b56040-f2f0-4077-8d27-40dca7c5cb09) | ![image](https://github.com/user-attachments/assets/cb11b39b-45fb-4961-a2cd-6491ff367758) |
 
+#### Steps
+
 > Repeat the [soldering steps](#soldering-steps) you learned from the previous section. 
 
 1. First solder one of the 4 mounting legs on the side to make it stable.
@@ -73,6 +75,8 @@ The PCB has support for [basic I2C OLED display](https://www.aliexpress.com/item
 | Without Socket Header | With Socket Header |
 |---|---|
 | ![image](https://github.com/user-attachments/assets/4f08f87d-6dd4-46e0-adee-4f316d1ba125) | ![image](https://github.com/user-attachments/assets/0313deff-ed3f-4845-a0c2-18ddf5884e71) |
+
+#### Steps
 
 1. First place the _2.54mm pitch 5-pin_ socket header from the top and tape it using masking/painters/kapton tape.
 2. Now solder the header pins from the back; one by one.
