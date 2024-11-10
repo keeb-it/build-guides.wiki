@@ -84,9 +84,16 @@ The PCB has support for [basic I2C OLED display](https://www.aliexpress.com/item
 
 ### TRRS Connector
 
+The PCB is designed with wireless connectivity in mind using [ZMK](https://zmk.dev/); however, it also supports wired-split (full-duplex) mode. If you want to use the board wirelessly, then jump to the [next section](#reset-switch).
+
 | Without Connector | With Connector |
 |---|---|
-|  |  |
+| ![image](https://github.com/user-attachments/assets/6cb07327-fe0a-4e26-b0f8-73e210625ca2) | ![image](https://github.com/user-attachments/assets/606de01b-4c95-4675-bdb5-3b913608360a) |
+
+#### Steps
+
+1.
+2.
 
 ### Reset Switch
 
