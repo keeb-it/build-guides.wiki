@@ -1,4 +1,4 @@
-This is the build guide for acorn pro ‐ 40% Wireless Split Keyboard (Modified Corne v3)!
+This is the build guide for **acorn pro** ‐ 40% Wireless Split Keyboard (Modified Corne v3)!
 
 # Assembly
 
@@ -18,6 +18,8 @@ The diode has specific markings to indicate its orientation. The side with the `
 |---|---|
 | ![image](https://github.com/user-attachments/assets/30d24cb0-7f87-4b31-80cf-8bedcc638b9c) | ![image](https://github.com/user-attachments/assets/9ac42326-639a-4542-b8ed-61653750cfc6) |
 
+<a id="soldering-steps" href="#" />
+
 #### Steps
 
 1. Apply solder to one of the diode's pads on the PCB.
@@ -34,11 +36,13 @@ The diode has specific markings to indicate its orientation. The side with the `
 
 ### Hotswap Sockets
 
-PCB supports both MX and Choc hotswap sockets so you can choose either but it is possible to solder both types of sockets on the same PCB.
+The PCB supports both MX and Choc hotswap sockets so you can choose either. However, it is possible to solder both types of sockets on the same PCB. MX sockets are north-facing and chocs are south-facing.
 
-| Without Switch | With Switch |
+| Without Socket (MX) | With Socket (MX) |
 |---|---|
-|   |   |
+| ![image](https://github.com/user-attachments/assets/6ffc975b-0c63-4143-b33d-28f8d7345f05) | ![image](https://github.com/user-attachments/assets/601a2181-9e29-4f11-89ed-31b95233e447) |
+
+Repeat the [soldering steps](#soldering-steps) you learned from the diodes section.
 
 ### Power Switch
 
