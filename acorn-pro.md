@@ -79,8 +79,8 @@ The PCB has support for [basic I2C OLED display](https://www.aliexpress.com/item
 #### Steps
 
 1. First place the _2.54mm pitch 5-pin_ socket header from the top and tape it using masking/painters/kapton tape.
-2. Now solder the header pins from the back; one by one.
-2. Optionally, solder 2pcs 2k-2.2k R805 Resistors below headers if you want to use OLED. Leave them if you want to use nice!view.
+2. Now solder the header pins from the back.
+2. Optionally, solder 2pcs 2k-2.2k R805 Resistors (those small black components below the header) if you want to use OLED. Leave them if you want to use nice!view.
 
 ### TRRS Connector
 
@@ -92,13 +92,30 @@ The PCB is designed with wireless connectivity in mind using [ZMK](https://zmk.d
 
 #### Steps
 
-1.
-2.
+1. First we need to solder the RX-TX jumper pads on both halves.
+
+- Solder the middle pad with `RX` pad on the front side.
+
+| Left Side (Front) | Right Side (Front) |
+|---|---|
+| ![image](https://github.com/user-attachments/assets/e2b435fe-50b6-41d9-9bd0-6349091cff29) | ![image](https://github.com/user-attachments/assets/36a0e582-f8a2-49a2-9dde-e79918b74e53) |
+
+- Then, solder the middle pad `TX` pads on the back side.
+
+| Left Side (Back) | Right Side (Back) |
+|---|---|
+| ![image](https://github.com/user-attachments/assets/4b07bbf1-abae-4e31-bcaf-c3027fedc602) | ![image](https://github.com/user-attachments/assets/56504ef0-1128-401b-a944-d8dbb17fd6bd) |
+
+2. Now place the TRRS connector and tape it down.
+3. Finally, Solder the pins coming out from the back.
+
+| ![image](https://github.com/user-attachments/assets/251347c8-5fd8-41c6-b7ea-fc4eb27f0745) |
+|---|
 
 ### Reset Switch
 
 | Without Reset Switch | With Reset Switch |
 |---|---|
-|  |  |
+| ![image](https://github.com/user-attachments/assets/feca3177-7fde-47e1-ab86-30e3b8524290) | ![image](https://github.com/user-attachments/assets/9432acf1-1bde-4340-b1ca-2ca69be7f7f9) |
 
 # Firmware
