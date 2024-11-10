@@ -80,7 +80,7 @@ The PCB has support for [basic I2C OLED display](https://www.aliexpress.com/item
 
 1. First place the _2.54mm pitch 5-pin_ socket header from the top and tape it using masking/painters/kapton tape.
 2. Now solder the header pins from the back; one by one.
-2. Optionally, solder 2 x 2k-2.2k R805 Resistors below headers if you want to use OLED. Leave them if you want to use nice!view.
+2. Optionally, solder 2pcs 2k-2.2k R805 Resistors below headers if you want to use OLED. Leave them if you want to use nice!view.
 
 ### TRRS Connector
 
