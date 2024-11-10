@@ -42,7 +42,7 @@ The PCB supports both MX and Choc hotswap sockets so you can choose either. Howe
 |---|---|
 | ![image](https://github.com/user-attachments/assets/6ffc975b-0c63-4143-b33d-28f8d7345f05) | ![image](https://github.com/user-attachments/assets/601a2181-9e29-4f11-89ed-31b95233e447) |
 
-Repeat the [soldering steps](#soldering-steps) you learned from the diodes section.
+Repeat the [soldering steps](#soldering-steps) you learned from the previous section to solder all the hotswap sockets; 42 in total.
 
 ### Power Switch
 
