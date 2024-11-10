@@ -36,7 +36,7 @@ The diode has specific markings to indicate its orientation. The side with the `
 
 ### Hotswap Sockets
 
-The PCB supports both MX and Choc hotswap sockets so you can choose either. However, it is possible to solder both types of sockets on the same PCB. MX sockets are north-facing and chocs are south-facing.
+The PCB supports MX and Choc hotswap sockets so you can choose either. However, it is possible to solder both types of sockets on the same PCB. MX sockets are north-facing and chocs are south-facing.
 
 | Without Socket (MX) | With Socket (MX) |
 |---|---|
@@ -52,11 +52,25 @@ The power switch is located adjacent to nice!view headers. Pulling the switch ha
 |---|---|
 | ![image](https://github.com/user-attachments/assets/19b56040-f2f0-4077-8d27-40dca7c5cb09) | ![image](https://github.com/user-attachments/assets/cb11b39b-45fb-4961-a2cd-6491ff367758) |
 
+Repeat the [soldering steps](#soldering-steps) you learned from the previous section. First solder the 4 mounting legs on the side, then 3 contact legs for power on and off.
+
 ### nice!view/OLED Headers
+
+| Without Socket Header | With Socket Header |
+|---|---|
+| ![image](https://github.com/user-attachments/assets/4f08f87d-6dd4-46e0-adee-4f316d1ba125) | ![image](https://github.com/user-attachments/assets/0313deff-ed3f-4845-a0c2-18ddf5884e71) |
 
 ### TRRS Connector
 
+| Without Connector | With Connector |
+|---|---|
+|  |  |
+
 ### Reset Switch
+
+| Without Reset Switch | With Reset Switch |
+|---|---|
+|  |  |
 
 ### MCU
 
