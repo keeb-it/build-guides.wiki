@@ -34,6 +34,18 @@ The diode has specific markings to indicate its orientation. The side with the `
 
 5. Finally complete soldering all the diodes. 42 diodes in total.
 
+### MCU
+
+| Without MCU | With MCU |
+|---|---|
+|  |  |
+
+
+
+### Testing
+
+At this point our board is semi-functional, and we can test it to see if the board is functional and everything is soldered correctly.
+
 ### Hotswap Sockets
 
 The PCB supports MX and Choc hotswap sockets so you can choose either. However, it is possible to solder both types of sockets on the same PCB. MX sockets are north-facing and chocs are south-facing.
@@ -60,11 +72,6 @@ The power switch is located adjacent to nice!view headers. Pulling the switch ha
 2. Then solder reset of the mounting legs. Make sure the switch is sitting flushed.
 3. Finally solder the 3 contact legs for power on and off.
 
-### MCU
-
-| Without MCU | With MCU |
-|---|---|
-|  |  |
 
 ### nice!view/OLED Headers
 
@@ -119,3 +126,5 @@ The PCB is designed with wireless connectivity in mind using [ZMK](https://zmk.d
 | ![image](https://github.com/user-attachments/assets/feca3177-7fde-47e1-ab86-30e3b8524290) | ![image](https://github.com/user-attachments/assets/9432acf1-1bde-4340-b1ca-2ca69be7f7f9) |
 
 # Firmware
+
+You can find [ZMK](https://zmk.dev/) firmware [here](https://github.com/keeb-it/zmk-keyboards/tree/main/boards/shields/acorn)
