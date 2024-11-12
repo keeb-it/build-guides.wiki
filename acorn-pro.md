@@ -22,25 +22,21 @@ The diode has specific markings to indicate its orientation. The side with the `
 
 #### Steps
 
-1. Apply solder to one of the diode's pads on the PCB.
-
-2. Hold the diode in the correct orientation with the tweezers. Heat the soldered pad, and place the diode firmly on the solder pad so that the pad and leg are welded together.
+1. Diodes need to go on to the bottom side. 
+2.Apply solder to one of the diode's pads on the PCB.
+3. Hold the diode in the correct orientation with the tweezers. Heat the soldered pad, and place the diode firmly on the solder pad so that the pad and leg are welded together.
 
 > TIP = If solder is sticking to the iron or not flowing properly, then put a small amount of flux over the pad to remove oxidation and prevent it from further oxidation.
 
-3. Make sure the diode is sitting flushed on the PCB; if not then gently press the diode with a tweezer to heat the pad to make it go flush.
-
-4. Repeat the soldering with the other pad/leg.
-
-5. Finally complete soldering all the diodes. 42 diodes in total.
+4. Make sure the diode is sitting flushed on the PCB; if not then gently press the diode with a tweezer to heat the pad to make it go flush.
+5. Repeat the soldering with the other pad/leg.
+6. Finally complete soldering all the diodes. 42 diodes in total.
 
 ### MCU
 
 | Without MCU | With MCU |
 |---|---|
-|  |  |
-
-
+|   |   |
 
 ### Testing
 
@@ -131,10 +127,10 @@ The PCB is designed with wireless connectivity in mind using [ZMK](https://zmk.d
 |---|---|
 |   |   |
 
-******Steps
+#### Steps
 
-
-1.
+1. JST connector needs to go on the bottom side, so place the connector and tape it.
+2. Solder the pins coming from the other side.
 
 # Firmware
 
