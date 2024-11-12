@@ -125,6 +125,17 @@ The PCB is designed with wireless connectivity in mind using [ZMK](https://zmk.d
 |---|---|
 | ![image](https://github.com/user-attachments/assets/feca3177-7fde-47e1-ab86-30e3b8524290) | ![image](https://github.com/user-attachments/assets/9432acf1-1bde-4340-b1ca-2ca69be7f7f9) |
 
+### JST Connector
+
+| Without JST Connector | With JST Connector |
+|---|---|
+|   |   |
+
+******Steps
+
+
+1.
+
 # Firmware
 
 You can find [ZMK](https://zmk.dev/) firmware [here](https://github.com/keeb-it/zmk-keyboards/tree/main/boards/shields/acorn)
