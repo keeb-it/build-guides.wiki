@@ -22,8 +22,8 @@ The diode has specific markings to indicate its orientation. The side with the `
 
 #### Steps
 
-1. Diodes need to go on to the bottom side. 
-2.Apply solder to one of the diode's pads on the PCB.
+1. Diodes need to go on to the back side. 
+2. Apply solder to one of the diode's pads on the PCB.
 3. Hold the diode in the correct orientation with the tweezers. Heat the soldered pad, and place the diode firmly on the solder pad so that the pad and leg are welded together.
 
 > TIP = If solder is sticking to the iron or not flowing properly, then put a small amount of flux over the pad to remove oxidation and prevent it from further oxidation.
@@ -44,7 +44,7 @@ At this point our board is semi-functional, and we can test it to see if the boa
 
 ### Hotswap Sockets
 
-The PCB supports MX and Choc hotswap sockets so you can choose either. However, it is possible to solder both types of sockets on the same PCB. MX sockets are north-facing and chocs are south-facing.
+The PCB supports MX and Choc hotswap sockets so you can choose either. However, it is possible to solder both types of sockets on the same PCB. MX sockets are north-facing and chocs are south-facing. Hotswap sockets needs to go on the back side.
 
 | Without Socket (MX) | With Socket (MX) |
 |---|---|
