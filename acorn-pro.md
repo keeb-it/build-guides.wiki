@@ -38,18 +38,24 @@ The diode has specific markings to indicate its orientation. The side with the `
 |---|---|
 |   |   |
 
-> Befor soldering, decide how you want your mcu to be mounted i.e., face-up or face-down. For sake of example, I'll proceed with face-up MCU.
+> Before soldering, decide how you want your MCU to be mounted i.e., face-up or face-down. Check the following image to get the idea.\
+> **For sake of build steps, I'll proceed with face-up MCU**.
 
 | ![image](https://github.com/user-attachments/assets/7a4122db-ff8c-431d-8758-db6cf6027142) |
 |---|
 
 #### Steps
 
-1. Start with soldering jumper pads on the back side.
+1. Start with soldering all the jumper pads on the back side.
+2. Place the _2.54mm pitch 5-pin_ socket header and tape it down.
+3. Solder the pins coming out from the back.
+4. Repeat the same with other side.
 
 ### Testing
 
 At this point our board is semi-functional, and we can test it to see if the board is functional and everything is soldered correctly.
+
+---
 
 ### Hotswap Sockets
 
@@ -76,7 +82,6 @@ The power switch is located adjacent to nice!view headers. Pulling the switch ha
 1. First solder one of the 4 mounting legs on the side to make it stable.
 2. Then solder reset of the mounting legs. Make sure the switch is sitting flushed.
 3. Finally solder the 3 contact legs for power on and off.
-
 
 ### nice!view/OLED Headers
 
