@@ -38,6 +38,15 @@ The diode has specific markings to indicate its orientation. The side with the `
 |---|---|
 |   |   |
 
+> Befor soldering, decide how you want your mcu to be mounted i.e., face-up or face-down. For sake of example, I'll proceed with face-up MCU.
+
+| ![image](https://github.com/user-attachments/assets/7a4122db-ff8c-431d-8758-db6cf6027142) |
+|---|
+
+#### Steps
+
+1. Start with soldering jumper pads on the back side.
+
 ### Testing
 
 At this point our board is semi-functional, and we can test it to see if the board is functional and everything is soldered correctly.
@@ -82,8 +91,9 @@ The PCB has support for [basic I2C OLED display](https://www.aliexpress.com/item
 #### Steps
 
 1. First place the _2.54mm pitch 5-pin_ socket header from the top and tape it using masking/painters/kapton tape.
-2. Now solder the header pins from the back.
-2. Optionally, solder 2pcs 2k-2.2k R805 Resistors (those small black components below the header) if you want to use OLED. Leave them if you want to use nice!view.
+2. Solder the 4 jumper pads on the back; just above the pins. 
+3. Now solder the header pins from the back.
+4. Optionally, solder 2pcs 2k-2.2k R805 Resistors (those small black components below the header) if you want to use OLED. Leave them if you want to use nice!view.
 
 ### TRRS Connector
 
@@ -110,7 +120,8 @@ The PCB is designed with wireless connectivity in mind using [ZMK](https://zmk.d
 | ![image](https://github.com/user-attachments/assets/4b07bbf1-abae-4e31-bcaf-c3027fedc602) | ![image](https://github.com/user-attachments/assets/56504ef0-1128-401b-a944-d8dbb17fd6bd) |
 
 2. Now place the TRRS connector and tape it down.
-3. Finally, Solder the pins coming out from the back.
+4. Solder the 2 jumper pads on the back, near the last pin.
+3. Finally, solder all the pins coming out from the back.
 
 | ![image](https://github.com/user-attachments/assets/251347c8-5fd8-41c6-b7ea-fc4eb27f0745) |
 |---|
