@@ -145,8 +145,9 @@ The PCB is designed with wireless connectivity in mind using [ZMK](https://zmk.d
 
 #### Steps
 
-1. JST connector needs to go on the bottom side, so place the connector and tape it.
+1. Place the _2mm Pitch JST connector_ and tape it.
 2. Solder the pins coming from the other side.
+3. Finally, solder the 2 jumper pads adjacent to the pins.
 
 # Firmware
 
