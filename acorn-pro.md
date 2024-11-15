@@ -1,27 +1,33 @@
 This is the build guide for **acorn pro** ‐ 40% Wireless Split Keyboard (Modified Corne v3)!
 
-| **Designator**                                                                                          | **Footprint**                           | **Quantity** | **Value**           | **Notes** |
-|---------------------------------------------------------------------------------------------------------|-----------------------------------------|--------------|---------------------|-----------------|
-| BT1                                                                                                     | JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal | 1            | LiPo                |                 |
-| D1, D10, D11, D12, D13, D14, D15, D16, D17, D18, D19, D2, D20, D21, D3, D4, D5, D6, D7, D8, D9          | Diode_SOD123                            | 21           | 1N4148              |                 |
-| G1, G2                                                                                                  | corne-logo-horizontal                   | 2            | LOGO                |                 |
-| H1, H2, H3, H4, H5, H6, H7                                                                              | M2_Spacer                               | 7            | M2                  |                 |
-| H8, H9                                                                                                  | M2_Screw                                | 2            | M2                  |                 |
-| J1                                                                                                      | PinSocket_1x05_P2.54mm_DoubleSided      | 1            | I2C/SPI             |                 |
-| J2                                                                                                      | PJ-320A                                 | 1            | PJ320A              |                 |
-| JP1, JP2, JP3, JP4, JP5, JP6, JP7, JP8                                                                  | Jumper                                  | 8            | SolderJumper_2_Open |                 |
-| JP10                                                                                                    | Jumper                                  | 1            | +VBAT               |                 |
-| JP11                                                                                                    | Jumper                                  | 1            | +GND                |                 |
-| JP12                                                                                                    | Jumper                                  | 1            | -GND                |                 |
-| JP13, JP9                                                                                               | Jumper3                                 | 2            | SolderJumper_3_Open |                 |
-| JP14                                                                                                    | Jumper                                  | 1            | -VBAT               |                 |
-| PWR1                                                                                                    | SW_SPDT_PCM12                           | 1            | PCM12               |                 |
-| R1, R2                                                                                                  | R_0805_DoubleSided                      | 2            | 2k2                 |                 |
-| RST1                                                                                                    | SW_SPST_B3U-1000P-B                     | 1            | B3U-1000P-B         |                 |
-| SW1, SW10, SW11, SW12, SW13, SW14, SW15, SW16, SW17, SW18, SW2, SW20, SW3, SW4, SW5, SW6, SW7, SW8, SW9 | MX-Choc-Hotswap-1U-Reversible           | 19           | 1u                  |                 |
-| SW19                                                                                                    | MX-Choc-Hotswap-1U-Reversible_Encoder   | 1            | 1u                  |                 |
-| SW21                                                                                                    | MX-Choc-Hotswap-1.5U_Reversible         | 1            | 1.5u                |                 |
+## Parts
 
+### Required
+
+Following are the parts are required for building the PCB:
+
+| **Designator**         | **Footprint**                           | **Quantity** | **Remarks**                           |
+|------------------------|-----------------------------------------|--------------|---------------------------------------|
+| Main PCB               |                                         | 2            |                                       |
+| MCU Board              | Any promicro pinout compatible board    | 2            | [List of mcu supported by ZMK](https://zmk.dev/docs/hardware#pro_micro) |
+| JST Connector          | JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal | 2            | LiPo                                  |
+| Diodes                 | 1N41148 D123                            | 42           | 1N4148                                |
+| OLED Sockets           | PinSocket_1x05_P2.54mm_DoubleSided      | 1            | I2C/SPI                               |
+| TRRS Connector         | PJ-320A                                 | 1            | PJ320A                                |
+| Power Switch           | SW_SPDT_PCM12                           | 1            | PCM12                                 |
+| Pull-Up Resistors      | R_0805_DoubleSided                      | 2            | 2k2                                   |
+| Reset Switch           | SW_SPST_B3U-1000P-B                     | 1            | B3U-1000P-B                           |
+| Hotswap Sockets        | MX or Choc                              | 21           | 1u                                    |
+
+Following are the parts required for assembling the board:
+
+| **Name**               | **Type**                                | **Quantity** | **Remarks**                           |
+|------------------------|-----------------------------------------|--------------|---------------------------------------|
+| Case                   | 3D Printed                              | 2            | Get 3D models from [here](https://www.printables.com/model/1041511-wireless-corne-case-mx-and-low-profile) |
+| Spacers                | M2 8-10mm                               | 42           | For case                              |
+| Spacers                | M2 10mm                                 | 4            | For MCU/OLED Cover                    |
+| Screws                 | M2 6mm                                  | 28           |                                       |
+| MCU/OLED Covers        | Acrylic/3D Printed                      | 2            |                                       | 
 
 # Assembly
 
