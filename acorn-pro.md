@@ -16,10 +16,9 @@ The following are the parts required for building the PCB:
 | TRRS Connector         | PJ-320A                                 | 2            |                                       |
 | Power Switch           | SW_SPDT_PCM12                           | 2            |                                       |
 | JST Connector          | JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal | 2            |                                       |
-| Battery                | 3.7v Lithium Polymer            | 2            |                                       |
-
-| OLED Sockets           | PinSocket_1x05_P2.54mm_DoubleSided      | 1            |                                       |
-| Pull-Up Resistors      | 2-2.2k 0805                             | 2            |                                       |
+| Battery                | 3.7v Lithium Polymer with Protection    | 2            |                                       |
+| OLED Sockets           | PinSocket 5 Pin 2.54mm Pitch            | 1            |                                       |
+| Pull-Up Resistors      | 2k-2.2k 0805                            | 2            |                                       |
 
 The following are the parts required for assembling the board:
 
@@ -29,7 +28,9 @@ The following are the parts required for assembling the board:
 | Spacers                | M2 8-10mm                               | 42           | For case                              |
 | Spacers                | M2 10mm                                 | 4            | For MCU/OLED Cover                    |
 | Screws                 | M2 6mm                                  | 28           |                                       |
-| MCU/OLED Covers        | Acrylic/3D Printed                      | 2            |                                       | 
+| MCU/OLED Covers        | Acrylic/3D Printed                      | 2            |                                       |
+| Switches               | MX or Choc Compatible                   | 42           |                                       |  
+| Keycaps                | MX or Choc Profile                      | 42           |                                       | 
 
 # Assembly
 
