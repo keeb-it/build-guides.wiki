@@ -4,22 +4,24 @@ This is the build guide for **acorn pro** ‐ 40% Wireless Split Keyboard (Modif
 
 ### Required
 
-Following are the parts are required for building the PCB:
+The following are the parts required for building the PCB:
 
-| **Designator**         | **Footprint**                           | **Quantity** | **Remarks**                           |
+| **Name**               | **Type**                                | **Quantity** | **Remarks**                           |
 |------------------------|-----------------------------------------|--------------|---------------------------------------|
 | Main PCB               |                                         | 2            |                                       |
 | MCU Board              | Any promicro pinout compatible board    | 2            | [List of mcu supported by ZMK](https://zmk.dev/docs/hardware#pro_micro) |
-| JST Connector          | JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal | 2            | LiPo                                  |
-| Diodes                 | 1N41148 D123                            | 42           | 1N4148                                |
-| OLED Sockets           | PinSocket_1x05_P2.54mm_DoubleSided      | 1            | I2C/SPI                               |
-| TRRS Connector         | PJ-320A                                 | 1            | PJ320A                                |
-| Power Switch           | SW_SPDT_PCM12                           | 1            | PCM12                                 |
-| Pull-Up Resistors      | R_0805_DoubleSided                      | 2            | 2k2                                   |
-| Reset Switch           | SW_SPST_B3U-1000P-B                     | 1            | B3U-1000P-B                           |
-| Hotswap Sockets        | MX or Choc                              | 21           | 1u                                    |
+| Diodes                 | 1N41148 SOD-123                         | 42           |                                       |
+| Hotswap Sockets        | MX or Choc                              | 42           |                                       |
+| Reset Switch           | B3U-1000P-B                             | 2            |                                       |
+| TRRS Connector         | PJ-320A                                 | 2            |                                       |
+| Power Switch           | SW_SPDT_PCM12                           | 2            |                                       |
+| JST Connector          | JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal | 2            |                                       |
+| Battery                | 3.7v Lithium Polymer            | 2            |                                       |
 
-Following are the parts required for assembling the board:
+| OLED Sockets           | PinSocket_1x05_P2.54mm_DoubleSided      | 1            |                                       |
+| Pull-Up Resistors      | 2-2.2k 0805                             | 2            |                                       |
+
+The following are the parts required for assembling the board:
 
 | **Name**               | **Type**                                | **Quantity** | **Remarks**                           |
 |------------------------|-----------------------------------------|--------------|---------------------------------------|
@@ -51,13 +53,13 @@ The diode has specific markings to indicate its orientation. The side with the `
 
 #### Steps
 
-1. Diodes need to go on to the back side. 
+1. Diodes need to go onto the backside. 
 2. Apply solder to one of the diode's pads on the PCB.
 3. Hold the diode in the correct orientation with the tweezers. Heat the soldered pad, and place the diode firmly on the solder pad so that the pad and leg are welded together.
 
 > TIP = If solder is sticking to the iron or not flowing properly, then put a small amount of flux over the pad to remove oxidation and prevent it from further oxidation.
 
-4. Make sure the diode is sitting flushed on the PCB; if not then gently press the diode with a tweezer to heat the pad to make it go flush.
+4. Make sure the diode is sitting flush on the PCB; if not, gently press the diode with a tweezer to heat the pad and make it go flush.
 5. Repeat the soldering with the other pad/leg.
 6. Finally complete soldering all the diodes. 42 diodes in total.
 
@@ -68,27 +70,27 @@ The diode has specific markings to indicate its orientation. The side with the `
 |   |   |
 
 > Before soldering, decide how you want your MCU to be mounted i.e., face-up or face-down. Check the following image to get the idea.\
-> **For sake of build steps, I'll proceed with face-up MCU**.
+> **For the sake of build steps, I'll proceed with face-up MCU**.
 
 | ![image](https://github.com/user-attachments/assets/7a4122db-ff8c-431d-8758-db6cf6027142) |
 |---|
 
 #### Steps
 
-1. Start with soldering all the jumper pads on the back side.
+1. Start with soldering all the jumper pads on the backside.
 2. Place the _2.54mm pitch 5-pin_ socket header and tape it down.
 3. Solder the pins coming out from the back.
-4. Repeat the same with other side.
+4. Repeat the same with the other side.
 
 ### Testing
 
-At this point our board is semi-functional, and we can test it to see if the board is functional and everything is soldered correctly.
+At this point, our board is semi-functional, and we can test it to ensure that it is functional and everything is soldered correctly.
 
 ---
 
 ### Hotswap Sockets
 
-The PCB supports MX and Choc hotswap sockets so you can choose either. However, it is possible to solder both types of sockets on the same PCB. MX sockets are north-facing and chocs are south-facing. Hotswap sockets needs to go on the back side.
+The PCB supports MX and Choc hotswap sockets so you can choose either. However, it is possible to solder both types of sockets on the same PCB. MX sockets are north-facing and chocs are south-facing. Hotswap sockets need to go on the backside.
 
 | Without Socket (MX) | With Socket (MX) |
 |---|---|
@@ -127,7 +129,7 @@ The PCB has support for [basic I2C OLED display](https://www.aliexpress.com/item
 1. First place the _2.54mm pitch 5-pin_ socket header from the top and tape it using masking/painters/kapton tape.
 2. Solder the 4 jumper pads on the back; just above the pins. 
 3. Now solder the header pins from the back.
-4. Optionally, solder 2pcs 2k-2.2k R805 Resistors (those small black components below the header) if you want to use OLED. Leave them if you want to use nice!view.
+4. Optionally, solder 2pcs 2k-2.2k R805 Resistors (those small black components below the header) if you want to use OLED. Leave them if you want to use a nice!view.
 
 ### TRRS Connector
 
@@ -141,19 +143,19 @@ The PCB is designed with wireless connectivity in mind using [ZMK](https://zmk.d
 
 1. First we need to solder the RX-TX jumper pads on both halves.
 
-- Solder the middle pad with `RX` pad on the front side.
+- Solder the middle pad with the `RX` pad on the front side.
 
 | Left Side (Front) | Right Side (Front) |
 |---|---|
 | ![image](https://github.com/user-attachments/assets/e2b435fe-50b6-41d9-9bd0-6349091cff29) | ![image](https://github.com/user-attachments/assets/36a0e582-f8a2-49a2-9dde-e79918b74e53) |
 
-- Then, solder the middle pad `TX` pads on the back side.
+- Then, solder the middle pad `TX` pads on the backside.
 
 | Left Side (Back) | Right Side (Back) |
 |---|---|
 | ![image](https://github.com/user-attachments/assets/4b07bbf1-abae-4e31-bcaf-c3027fedc602) | ![image](https://github.com/user-attachments/assets/56504ef0-1128-401b-a944-d8dbb17fd6bd) |
 
-2. Now place the TRRS connector and tape it down.
+2. Now, place the TRRS connector and tape it down.
 4. Solder the 2 jumper pads on the back, near the last pin.
 3. Finally, solder all the pins coming out from the back.
 
