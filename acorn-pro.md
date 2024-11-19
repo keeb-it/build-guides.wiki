@@ -1,6 +1,6 @@
 This is the build guide for **acorn pro** ‐ 40% Wireless Split Keyboard (Modified Corne v3)!
 
-## Parts
+# Parts
 
 ### Required
 
@@ -44,7 +44,7 @@ The following are the parts required for assembling the board:
 
 > TIP = To solder [SMD diodes](https://www.diodes.com/assets/Datasheets/BAV16W_1N4148W.pdf), fine-tip tweezers are recommended as diodes are very small in size.
 
-The diode has specific markings to indicate its orientation. The side with the `|` mark needs to be aligned with the `▷∣` mark on the PCB. 
+The diode has specific markings to indicate its orientation. The side with the `|` mark must be aligned with the `▷∣` mark on the PCB. 
 
 | Without Diode | With Diode |
 |---|---|
@@ -60,7 +60,7 @@ The diode has specific markings to indicate its orientation. The side with the `
 
 > TIP = If solder is sticking to the iron or not flowing properly, then put a small amount of flux over the pad to remove oxidation and prevent it from further oxidation.
 
-4. Make sure the diode is sitting flush on the PCB; if not, gently press the diode with a tweezer to heat the pad and make it go flush.
+4. Make sure the diode is sitting flush on the PCB; if not, gently press it with a tweezer to heat the pad and make it go flush.
 5. Repeat the soldering with the other pad/leg.
 6. Finally complete soldering all the diodes. 42 diodes in total.
 
@@ -112,7 +112,7 @@ The power switch is located adjacent to nice!view headers. Pulling the switch ha
 > Repeat the [soldering steps](#soldering-steps) you learned from the previous section. 
 
 1. First solder one of the 4 mounting legs on the side to make it stable.
-2. Then solder reset of the mounting legs. Make sure the switch is sitting flushed.
+2. Then solder the rest of the mounting legs. Make sure the switch is sitting flushed.
 3. Finally solder the 3 contact legs for power on and off.
 
 ### nice!view/OLED Headers
