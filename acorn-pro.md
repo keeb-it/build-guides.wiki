@@ -99,6 +99,8 @@ The PCB supports MX and Choc hotswap sockets so you can choose either. However, 
 
 > Repeat the [soldering steps](#soldering-steps) you learned from the previous section to solder all the hotswap sockets; 42 in total.
 
+TODO: explain jumper pad to switch between encoder and choc.
+
 ### Power Switch
 
 The power switch is located adjacent to nice!view headers. Pulling the switch handle down will power it ON.
