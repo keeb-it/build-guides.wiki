@@ -95,11 +95,9 @@ The diode has specific markings to indicate its orientation. The side with the `
 
 ![IMG_20241128_195513](https://github.com/user-attachments/assets/e1634d24-5c93-44ff-9862-2d7629d3193c)
 
-
 3. Solder the pins coming out from the back.
 
 ![IMG_20241128_195756](https://github.com/user-attachments/assets/d96d1f58-29b4-4c4b-b8bb-09b4b566a0e8)
-
 
 4. Repeat the same with the other side and the other half.
 
@@ -168,11 +166,11 @@ The PCB has support for [basic I2C OLED display](https://www.aliexpress.com/item
 
 ![IMG_20241128_201151](https://github.com/user-attachments/assets/cc42e2db-9a42-4edb-a175-3111fac40798)
 
-3. Now solder the header pins from the back.
+3. Now solder the header pins coming out from the back.
 
 ![IMG_20241128_201551](https://github.com/user-attachments/assets/4703e8a0-57c5-4c09-88b3-9a97423bcfd8)
 
-4. Optionally, solder 2pcs 2k-2.2k R805 Resistors (those small black components below the header) if you want to use OLED. Leave them if you want to use a nice!view.
+4. Optionally, solder 2pcs 2k-2.2k R805 Resistors (those small black components below the header) if you want to use OLED. _Leave them if you want to use a nice!view_.
 
 ### TRRS Connector
 
