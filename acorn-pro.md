@@ -135,11 +135,11 @@ The power switch is located adjacent to nice!view headers. Pulling the switch ha
 
 > Repeat the [soldering steps](#soldering-steps) you learned from the previous section. 
 
-1. First apply solder to one of the 4 mounting legs on the side.
+1. Apply solder to one of the 4 mounting pads on the side.
 
 ![IMG_20241128_192502](https://github.com/user-attachments/assets/0f11ae2f-1630-4596-abbc-48a011fe802b)
 
-2. Place the switch in place, then solder the mounting leg whose pad was tinned earlier.
+2. Place the switch in place, and heat the soldered pad to weld the pad and leg together.
 
 ![IMG_20241128_192739](https://github.com/user-attachments/assets/53cc7f33-8fca-4a9b-b0fd-160b71a65981)
 
@@ -160,11 +160,14 @@ The PCB has support for [basic I2C OLED display](https://www.aliexpress.com/item
 
 #### Steps
 
-1. First place the _2.54mm pitch 5-pin_ socket header from the top and tape it using masking/painters/kapton tape.
+1. Solder the 4 jumper pads on the back. _Above the 5 OLED pinouts_.
+
+![IMG_20241128_190221](https://github.com/user-attachments/assets/0660dda6-d939-4a3c-abab-b3e2204e4222)
+
+2. Place the _2.54mm pitch 5-pin_ socket header from the top and tape it using masking/painters/kapton tape.
 
 ![IMG_20241128_201151](https://github.com/user-attachments/assets/cc42e2db-9a42-4edb-a175-3111fac40798)
 
-2. Solder the 4 jumper pads on the back; just above the pins. 
 3. Now solder the header pins from the back.
 
 ![IMG_20241128_201551](https://github.com/user-attachments/assets/4703e8a0-57c5-4c09-88b3-9a97423bcfd8)
@@ -197,12 +200,15 @@ The PCB is designed with wireless connectivity in mind using [ZMK](https://zmk.d
 | ![image](https://github.com/user-attachments/assets/4b07bbf1-abae-4e31-bcaf-c3027fedc602) | ![image](https://github.com/user-attachments/assets/56504ef0-1128-401b-a944-d8dbb17fd6bd) |
 |   | ![IMG_20241128_190436](https://github.com/user-attachments/assets/d3f660bb-57d0-4962-897d-9848a92ae26b) |
 
-2. Now you can place the TRRS connector and tape it down.
+2. Solder the 2 jumper pads on the back.
+
+![IMG_20241128_190117](https://github.com/user-attachments/assets/346a962a-1472-42d9-89f0-b48477e27f3a)
+
+3. Now you can place the TRRS connector and tape it down.
 
 ![IMG_20241128_200438](https://github.com/user-attachments/assets/83881557-6a36-4f2b-858f-2919da284cc2)
 
-4. Solder the 2 jumper pads on the back, near the last pin.
-3. Finally, solder all the pins coming out from the back.
+4. Finally, solder all the pins coming out from the back.
 
 | ![image](https://github.com/user-attachments/assets/251347c8-5fd8-41c6-b7ea-fc4eb27f0745) |
 |---|
@@ -212,6 +218,17 @@ The PCB is designed with wireless connectivity in mind using [ZMK](https://zmk.d
 | Without Reset Switch | With Reset Switch |
 |---|---|
 | ![image](https://github.com/user-attachments/assets/feca3177-7fde-47e1-ab86-30e3b8524290) | ![image](https://github.com/user-attachments/assets/9432acf1-1bde-4340-b1ca-2ca69be7f7f9) |
+
+#### Steps
+
+1. Apply solder to one of the pads.
+
+![IMG_20241128_194227](https://github.com/user-attachments/assets/d10e15bb-08fd-4f34-a870-0bcbd8417d29)
+
+2. Place the button and heat the soldered pad to weld the pad and leg together.
+3. Finally solder the other leg.
+
+![IMG_20241128_194630](https://github.com/user-attachments/assets/8fe9d312-1b52-4af9-a411-44d1941bf754)
 
 ### JST Connector
 
