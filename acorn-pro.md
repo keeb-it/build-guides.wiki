@@ -240,13 +240,17 @@ The PCB is designed with wireless connectivity in mind using [ZMK](https://zmk.d
 
 ![IMG_20241128_201727](https://github.com/user-attachments/assets/64b6a534-cc8c-402b-9d22-cf693d4d495d)
 
-2. Solder the pins coming from the other side.
+2. Solder the pins and the 2 jumper pads coming out from the other (top) side.
 
 ![IMG_20241128_202016](https://github.com/user-attachments/assets/6aa00ed7-18b1-4c17-986b-296058137fc7)
 
-3. Solder the 2 jumper pads adjacent to the pins.
+### Encoders (Optional)
 
-![IMG_20241128_200915](https://github.com/user-attachments/assets/2e77bd82-68f9-4070-ba58-403cf89e11ce)
+| Without Encoder | With Encoder |
+|---|---|
+|   |   |
+
+#### Steps
 
 # Firmware
 
