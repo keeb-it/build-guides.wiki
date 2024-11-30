@@ -56,12 +56,21 @@ The diode has specific markings to indicate its orientation. The side with the `
 
 1. Diodes need to go onto the backside. 
 2. Apply solder to one of the diode's pads on the PCB.
+
+![IMG_20241128_174557](https://github.com/user-attachments/assets/36543824-9a09-49e6-9975-c2d7080b2d86)
+
 3. Hold the diode in the correct orientation with the tweezers. Heat the soldered pad, and place the diode firmly on the solder pad so that the pad and leg are welded together.
 
 > TIP = If solder is sticking to the iron or not flowing properly, then put a small amount of flux over the pad to remove oxidation and prevent it from further oxidation.
 
+![IMG_20241128_175416](https://github.com/user-attachments/assets/b79fc4fe-faa2-4b68-bd1a-b553b3e8c7dd)
+
+
 4. Make sure the diode is sitting flush on the PCB; if not, gently press it with a tweezer to heat the pad and make it go flush.
 5. Repeat the soldering with the other pad/leg.
+
+![image](https://github.com/user-attachments/assets/930458d6-1c33-4756-8189-cf3680315cfa)
+
 6. Finally complete soldering all the diodes. 42 diodes in total.
 
 ### MCU
@@ -79,9 +88,22 @@ The diode has specific markings to indicate its orientation. The side with the `
 #### Steps
 
 1. Start with soldering all the jumper pads on the backside.
+
+![IMG_20241128_183738](https://github.com/user-attachments/assets/4aa5c27e-2d7d-4bdf-aa39-14235b33ffa9)
+
 2. Place the _2.54mm pitch 5-pin_ socket header and tape it down.
+
+![IMG_20241128_195513](https://github.com/user-attachments/assets/e1634d24-5c93-44ff-9862-2d7629d3193c)
+
+
 3. Solder the pins coming out from the back.
-4. Repeat the same with the other side.
+
+![IMG_20241128_195756](https://github.com/user-attachments/assets/d96d1f58-29b4-4c4b-b8bb-09b4b566a0e8)
+
+
+4. Repeat the same with the other side and the other half.
+
+![IMG_20241128_200236](https://github.com/user-attachments/assets/02ac9d01-ac3b-46dd-b662-d13e4c869a11)
 
 ### Testing
 
