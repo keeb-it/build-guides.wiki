@@ -135,9 +135,18 @@ The power switch is located adjacent to nice!view headers. Pulling the switch ha
 
 > Repeat the [soldering steps](#soldering-steps) you learned from the previous section. 
 
-1. First solder one of the 4 mounting legs on the side to make it stable.
-2. Then solder the rest of the mounting legs. Make sure the switch is sitting flushed.
+1. First apply solder to one of the 4 mounting legs on the side.
+
+![IMG_20241128_192502](https://github.com/user-attachments/assets/0f11ae2f-1630-4596-abbc-48a011fe802b)
+
+2. Place the switch in place, then solder the mounting leg whose pad was tinned earlier.
+
+![IMG_20241128_192739](https://github.com/user-attachments/assets/53cc7f33-8fca-4a9b-b0fd-160b71a65981)
+
+2. Now solder the rest of the mounting legs and make sure the switch is flushed to the PCB.
 3. Finally solder the 3 contact legs for power on and off.
+
+![IMG_20241128_193833](https://github.com/user-attachments/assets/771c2332-621d-464c-9470-2aed8553cf4d)
 
 ### nice!view/OLED Headers
 
@@ -152,8 +161,14 @@ The PCB has support for [basic I2C OLED display](https://www.aliexpress.com/item
 #### Steps
 
 1. First place the _2.54mm pitch 5-pin_ socket header from the top and tape it using masking/painters/kapton tape.
+
+![IMG_20241128_201151](https://github.com/user-attachments/assets/cc42e2db-9a42-4edb-a175-3111fac40798)
+
 2. Solder the 4 jumper pads on the back; just above the pins. 
 3. Now solder the header pins from the back.
+
+![IMG_20241128_201551](https://github.com/user-attachments/assets/4703e8a0-57c5-4c09-88b3-9a97423bcfd8)
+
 4. Optionally, solder 2pcs 2k-2.2k R805 Resistors (those small black components below the header) if you want to use OLED. Leave them if you want to use a nice!view.
 
 ### TRRS Connector
@@ -173,14 +188,19 @@ The PCB is designed with wireless connectivity in mind using [ZMK](https://zmk.d
 | Left Side (Front) | Right Side (Front) |
 |---|---|
 | ![image](https://github.com/user-attachments/assets/e2b435fe-50b6-41d9-9bd0-6349091cff29) | ![image](https://github.com/user-attachments/assets/36a0e582-f8a2-49a2-9dde-e79918b74e53) |
+|   | ![IMG_20241128_190329](https://github.com/user-attachments/assets/1e1e9a9b-e6af-403a-960b-412d2388df3c) |
 
-- Then, solder the middle pad `TX` pads on the backside.
+- Solder the middle pad `TX` pads on the backside.
 
 | Left Side (Back) | Right Side (Back) |
 |---|---|
 | ![image](https://github.com/user-attachments/assets/4b07bbf1-abae-4e31-bcaf-c3027fedc602) | ![image](https://github.com/user-attachments/assets/56504ef0-1128-401b-a944-d8dbb17fd6bd) |
+|   | ![IMG_20241128_190436](https://github.com/user-attachments/assets/d3f660bb-57d0-4962-897d-9848a92ae26b) |
 
-2. Now, place the TRRS connector and tape it down.
+2. Now you can place the TRRS connector and tape it down.
+
+![IMG_20241128_200438](https://github.com/user-attachments/assets/83881557-6a36-4f2b-858f-2919da284cc2)
+
 4. Solder the 2 jumper pads on the back, near the last pin.
 3. Finally, solder all the pins coming out from the back.
 
