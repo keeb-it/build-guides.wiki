@@ -81,8 +81,7 @@ The diode has specific markings to indicate its orientation. The side with the `
 > Before soldering, decide how you want your MCU to be mounted i.e., face-up or face-down. Check the following image to get the idea.\
 > **For the sake of build steps, I'll proceed with face-up MCU**.
 
-| ![image](https://github.com/user-attachments/assets/7a4122db-ff8c-431d-8758-db6cf6027142) |
-|---|
+![mcu-solder-orientation](https://github.com/user-attachments/assets/7a4122db-ff8c-431d-8758-db6cf6027142)
 
 #### Steps
 
@@ -116,9 +115,23 @@ The PCB supports MX and Choc hotswap sockets so you can choose either. However, 
 |---|---|
 | ![image](https://github.com/user-attachments/assets/6ffc975b-0c63-4143-b33d-28f8d7345f05) | ![image](https://github.com/user-attachments/assets/601a2181-9e29-4f11-89ed-31b95233e447) |
 
-> Repeat the [soldering steps](#soldering-steps) you learned from the previous section to solder all the hotswap sockets; 42 in total.
+#### Steps
 
-TODO: explain jumper pad to switch between encoder and choc.
+1. Apply solder to one of the (MX) socket's pads on the PCB.
+
+![IMG_20241201_181411](https://github.com/user-attachments/assets/136962b5-3ebe-4773-9bbb-bc76009e42dd)
+
+2. Place the socket and heat the soldered pad. _If needed press it down with the back side of tweezers_.
+
+![IMG_20241201_175358](https://github.com/user-attachments/assets/958bcb05-fb93-49e9-9c16-76e9efa2688e)
+
+3. Now solder the other socket pad.
+
+![IMG_20241201_175528](https://github.com/user-attachments/assets/433e582a-ef22-4945-8fb4-3ca865f0fea9)
+
+4. Repeat the above steps to solder all the hotswap sockets; 42 in total.
+
+# TODO: explain jumper pad to switch between encoder and choc.
 
 ### Power Switch
 
@@ -129,8 +142,6 @@ The power switch is located adjacent to nice!view headers. Pulling the switch ha
 | ![image](https://github.com/user-attachments/assets/19b56040-f2f0-4077-8d27-40dca7c5cb09) | ![image](https://github.com/user-attachments/assets/cb11b39b-45fb-4961-a2cd-6491ff367758) |
 
 #### Steps
-
-> Repeat the [soldering steps](#soldering-steps) you learned from the previous section. 
 
 1. Apply solder to one of the 4 mounting pads on the side.
 
@@ -174,7 +185,7 @@ The PCB has support for [basic I2C OLED display](https://www.aliexpress.com/item
 
 4. Optionally, solder 2pcs 2k-2.2k R805 Resistors (those small black components below the header) if you want to use OLED. _Leave them if you want to use a nice!view_.
 
-### TRRS Connector
+### TRRS Connector (Optional)
 
 The PCB is designed with wireless connectivity in mind using [ZMK](https://zmk.dev/); however, it also supports wired-split (full-duplex) mode. If you want to use the board wirelessly, then jump to the [next section](#reset-switch).
 
