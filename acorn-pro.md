@@ -63,8 +63,7 @@ The diode has specific markings to indicate its orientation. The side with the `
 
 > TIP = If solder is sticking to the iron or not flowing properly, then put a small amount of flux over the pad to remove oxidation and prevent it from further oxidation.
 
-![IMG_20241128_175416](https://github.com/user-attachments/assets/b79fc4fe-faa2-4b68-bd1a-b553b3e8c7dd)
-
+![IMG_20241201_135703](https://github.com/user-attachments/assets/f5fa5ce5-9c7f-4e45-9d71-ceb55729b80d)
 
 4. Make sure the diode is sitting flush on the PCB; if not, gently press it with a tweezer to heat the pad and make it go flush.
 5. Repeat the soldering with the other pad/leg.
@@ -139,9 +138,12 @@ The power switch is located adjacent to nice!view headers. Pulling the switch ha
 
 2. Place the switch in place, and heat the soldered pad to weld the pad and leg together.
 
-![IMG_20241128_192739](https://github.com/user-attachments/assets/53cc7f33-8fca-4a9b-b0fd-160b71a65981)
+![IMG_20241201_155003](https://github.com/user-attachments/assets/a0b905e1-eb16-4455-91b9-f5d01f620079)
 
 2. Now solder the rest of the mounting legs and make sure the switch is flushed to the PCB.
+
+![image](https://github.com/user-attachments/assets/57537cc3-d0df-4e80-9106-286cea6be8c0)
+
 3. Finally solder the 3 contact legs for power on and off.
 
 ![IMG_20241128_193833](https://github.com/user-attachments/assets/771c2332-621d-464c-9470-2aed8553cf4d)
@@ -189,27 +191,26 @@ The PCB is designed with wireless connectivity in mind using [ZMK](https://zmk.d
 | Left Side (Front) | Right Side (Front) |
 |---|---|
 | ![image](https://github.com/user-attachments/assets/e2b435fe-50b6-41d9-9bd0-6349091cff29) | ![image](https://github.com/user-attachments/assets/36a0e582-f8a2-49a2-9dde-e79918b74e53) |
-|   | ![IMG_20241128_190329](https://github.com/user-attachments/assets/1e1e9a9b-e6af-403a-960b-412d2388df3c) |
+| ![IMG_20241201_133509](https://github.com/user-attachments/assets/f2ba8dc1-7554-4abd-80b9-76bdedf40715) | ![IMG_20241128_190329](https://github.com/user-attachments/assets/1e1e9a9b-e6af-403a-960b-412d2388df3c) |
 
 - Solder the middle pad `TX` pads on the backside.
 
 | Left Side (Back) | Right Side (Back) |
 |---|---|
 | ![image](https://github.com/user-attachments/assets/4b07bbf1-abae-4e31-bcaf-c3027fedc602) | ![image](https://github.com/user-attachments/assets/56504ef0-1128-401b-a944-d8dbb17fd6bd) |
-|   | ![IMG_20241128_190436](https://github.com/user-attachments/assets/d3f660bb-57d0-4962-897d-9848a92ae26b) |
+| ![IMG_20241201_133534](https://github.com/user-attachments/assets/25ca2f78-de76-4334-b0ca-1adf2f2dc09b) | ![IMG_20241128_190436](https://github.com/user-attachments/assets/d3f660bb-57d0-4962-897d-9848a92ae26b) |
 
-2. Solder the 2 jumper pads on the back.
-
-![IMG_20241128_190117](https://github.com/user-attachments/assets/346a962a-1472-42d9-89f0-b48477e27f3a)
-
-3. Now you can place the TRRS connector and tape it down.
+2. Place the TRRS connector on the front and tape it down.
 
 ![IMG_20241128_200438](https://github.com/user-attachments/assets/83881557-6a36-4f2b-858f-2919da284cc2)
 
+3. Solder the 2 jumper pads on the back.
+
+![IMG_20241201_165535](https://github.com/user-attachments/assets/4e5d5b03-7295-4ebf-9054-ea9d6f1821f6)
+
 4. Finally, solder all the pins coming out from the back.
 
-| ![image](https://github.com/user-attachments/assets/251347c8-5fd8-41c6-b7ea-fc4eb27f0745) |
-|---|
+![IMG_20241201_170703](https://github.com/user-attachments/assets/db07933c-3392-4278-96a8-0fffe8848a7a)
 
 ### Reset Switch
 
@@ -224,6 +225,9 @@ The PCB is designed with wireless connectivity in mind using [ZMK](https://zmk.d
 ![IMG_20241128_194227](https://github.com/user-attachments/assets/d10e15bb-08fd-4f34-a870-0bcbd8417d29)
 
 2. Place the button and heat the soldered pad to weld the pad and leg together.
+
+![IMG_20241201_134856](https://github.com/user-attachments/assets/2070c1b6-61b7-4f09-9063-2d643d715cdc)
+
 3. Finally solder the other leg.
 
 ![IMG_20241128_194630](https://github.com/user-attachments/assets/8fe9d312-1b52-4af9-a411-44d1941bf754)
@@ -240,7 +244,11 @@ The PCB is designed with wireless connectivity in mind using [ZMK](https://zmk.d
 
 ![IMG_20241128_201727](https://github.com/user-attachments/assets/64b6a534-cc8c-402b-9d22-cf693d4d495d)
 
-2. Solder the pins and the 2 jumper pads coming out from the other (top) side.
+2. Solder the 2 jumper pads on the top.
+
+![IMG_20241201_171021](https://github.com/user-attachments/assets/49195ae1-34e2-42ca-8c06-43d2cfc4dcf1)
+
+3. Finally, solder the legs.
 
 ![IMG_20241128_202016](https://github.com/user-attachments/assets/6aa00ed7-18b1-4c17-986b-296058137fc7)
 
