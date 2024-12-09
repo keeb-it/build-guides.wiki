@@ -6,19 +6,21 @@ This is the build guide for **acorn pro** ‐ 40% Wireless Split Keyboard (Modif
 
 The following are the parts required for building the PCB:
 
-| **Name**               | **Type**                                | **Quantity** | **Remarks**                           |
-|------------------------|-----------------------------------------|--------------|---------------------------------------|
+| **Name**               | **Type**                                | **Quantity** | **Remarks**                           | Sourcing |
+|------------------------|-----------------------------------------|--------------|---------------------------------------|----------|
 | Main PCB               |                                         | 2            |                                       |
-| MCU Board              | Any promicro pinout compatible board    | 2            | [List of mcu supported by ZMK](https://zmk.dev/docs/hardware#pro_micro) |
-| Diodes                 | 1N41148 SOD-123                         | 42           |                                       |
-| Hotswap Sockets        | MX or Choc                              | 42           |                                       |
-| Reset Switch           | B3U-1000P-B                             | 2            |                                       |
-| TRRS Connector         | PJ-320A                                 | 2            |                                       |
-| Power Switch           | SW_SPDT_PCM12                           | 2            |                                       |
-| JST Connector          | JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal | 2            |                                       |
-| Battery                | 3.7v Lithium Polymer with Protection    | 2            |                                       |
-| OLED Sockets           | PinSocket 5 Pin 2.54mm Pitch            | 1            |                                       |
-| Pull-Up Resistors      | 2k-2.2k 0805                            | 2            |                                       |
+| MCU Board              | Any promicro pinout compatible board    | 2            | [List of mcu supported by ZMK](https://zmk.dev/docs/hardware#pro_micro) | India |
+| MCU Sockets            | PinSocket 13 Pin 2.54mm Pitch           | 2            |                                       | [India](https://www.sunrom.com/p/254mm-40x1-female-socket-strip-machine-round-pins) |
+| MCU Header Pins        | PinHeader 13 Pin 2.54mm Pitch           | 2            |                                       | India | 
+| Diodes                 | 1N41148 SOD-123                         | 42           |                                       | India [1](https://ifuturetech.org/product/1n4148-1n4148ws-t4-1n4148w-smd-0805-sod-323-in4148-0805-sod323-switching-diode/), [2](https://sharvielectronics.com/product/1n4148w-t4-high-speed-fast-switching-diode-sod-123-package/) |
+| Hotswap Sockets        | MX or Choc                              | 42           |                                       | India (MX [1](https://stackskb.com/store/gateron-hotswap-sockets/), [2](https://meckeys.com/shop/accessories/keyboard-accessories/key-switches/kailh-hot-swap-socket/) \| [Choc](https://neomacro.in/products/kailh-choc-pg1350-hot-swap-sockets)) |
+| Reset Switch           | B3U-1000P-B                             | 2            |                                       | [India](https://www.ktron.in/product/3x4x2mm-smd-tactile-switch) |
+| TRRS Connector         | PJ-320A                                 | 2            |                                       | [India](https://www.ktron.in/product/3-5mm-audio-jack-trrs-audio-jack-smd) |
+| Power Switch           | SW_SPDT_PCM12                           | 2            |                                       | [India](https://sharvielectronics.com/product/mini-slide-switch-7pin-smd-2-positions-h1-5mm-1p2t-spdt/) |
+| JST Connector          | JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal | 2            |                                       | [India](https://www.sunrom.com/p/2-pin-jst-ph-20mm-through-hole-header-horizontal-right-angle-side-entry) |
+| Battery                | 3.7v Lithium Polymer with Protection    | 2            |                                       | India |
+| OLED Sockets           | PinSocket 5 Pin 2.54mm Pitch            | 1            |                                       | [India](https://www.sunrom.com/p/254mm-40x1-female-socket-strip-machine-round-pins) |
+| (Optional) Pull-Up Resistors | 2k-2.2k 0805                            | 2            |                                       | [India](https://www.ktron.in/product/resistor-2k2-ohms-1-1-8w-smd-0805) |
 
 The following are the parts required for assembling the board:
 
