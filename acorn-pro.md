@@ -19,8 +19,7 @@ The following are the parts required for building the PCB:
 | Power Switch           | SW_SPDT_PCM12                           | 2            |                                       | [India](https://sharvielectronics.com/product/mini-slide-switch-7pin-smd-2-positions-h1-5mm-1p2t-spdt/) |
 | JST Connector          | JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal | 2            |                                       | [India](https://www.sunrom.com/p/2-pin-jst-ph-20mm-through-hole-header-horizontal-right-angle-side-entry) |
 | Battery                | 3.7v Lithium Polymer with Protection    | 2            |                                       | India |
-| OLED Sockets           | PinSocket 5 Pin 2.54mm Pitch            | 1            |                                       | [India](https://www.sunrom.com/p/254mm-40x1-female-socket-strip-machine-round-pins) |
-| (Optional) Pull-Up Resistors | 2k-2.2k 0805                            | 2            |                                       | [India](https://www.ktron.in/product/resistor-2k2-ohms-1-1-8w-smd-0805) |
+
 
 The following are the parts required for assembling the board:
 
@@ -33,6 +32,15 @@ The following are the parts required for assembling the board:
 | MCU/OLED Covers        | Acrylic/3D Printed                      | 2            |                                       |
 | Switches               | MX or Choc Compatible                   | 42           |                                       |  
 | Keycaps                | MX or Choc Profile                      | 42           |                                       | 
+
+### Optional
+
+The following are the optional parts that you can add to enhance the board:
+
+| **Name**               | **Type**                                | **Quantity** | **Remarks**                           | Sourcing |
+|------------------------|-----------------------------------------|--------------|---------------------------------------|----------|
+| OLED Sockets           | PinSocket 5 Pin 2.54mm Pitch            | 1            |                                       | [India](https://www.sunrom.com/p/254mm-40x1-female-socket-strip-machine-round-pins) |
+| (Optional) Pull-Up Resistors | 2k-2.2k 0805                            | 2            |                                       | [India](https://www.ktron.in/product/resistor-2k2-ohms-1-1-8w-smd-0805) |
 
 # Assembly
 
