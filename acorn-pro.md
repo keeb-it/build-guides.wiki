@@ -23,15 +23,15 @@ The following are the parts required for building the PCB:
 
 The following are the parts required for assembling the board:
 
-| **Name**               | **Type**                                | **Quantity** | **Remarks**                           |
-|------------------------|-----------------------------------------|--------------|---------------------------------------|
+| **Name**               | **Type**                                | **Quantity** | **Remarks**                           | Sourcing |
+|------------------------|-----------------------------------------|--------------|---------------------------------------|----------|
 | Case                   | 3D Printed                              | 2            | Get 3D models from [here](https://www.printables.com/model/1041511-wireless-corne-case-mx-and-low-profile) |
-| Spacers                | M2 8-10mm                               | 42           | For case                              |
-| Spacers                | M2 10mm                                 | 4            | For MCU/OLED Cover                    |
-| Screws                 | M2 6mm                                  | 28           |                                       |
-| MCU/OLED Covers        | Acrylic/3D Printed                      | 2            |                                       |
-| Switches               | MX or Choc Compatible                   | 42           |                                       |  
-| Keycaps                | MX or Choc Profile                      | 42           |                                       | 
+| Spacers                | M2 8-10mm                               | 42           | For case                              |          |
+| Spacers                | M2 10mm                                 | 4            | For MCU/OLED Cover                    |          |
+| Screws                 | M2 6mm                                  | 28           |                                       |          |
+| MCU/OLED Covers        | Acrylic/3D Printed                      | 2            |                                       |          |
+| Switches               | MX or Choc Compatible                   | 42           |                                       |          |
+| Keycaps                | MX or Choc Profile                      | 42           |                                       |          |
 
 ### Optional
 
