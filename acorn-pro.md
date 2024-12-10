@@ -75,7 +75,7 @@ The diode has specific markings to indicate its orientation. The side with the `
 
 ![IMG_20241201_135703](https://github.com/user-attachments/assets/f5fa5ce5-9c7f-4e45-9d71-ceb55729b80d)
 
-4. Make sure the diode is sitting flush on the PCB; if not, gently press it with a tweezer to heat the pad and make it go flush.
+4. Make sure the diode is sitting flush on the PCB; if not, gently press it with a tweezer and heat the pad to make it go flush.
 5. Repeat the soldering with the other pad/leg.
 
 ![image](https://github.com/user-attachments/assets/930458d6-1c33-4756-8189-cf3680315cfa)
