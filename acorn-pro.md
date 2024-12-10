@@ -281,6 +281,14 @@ The PCB is designed with wireless connectivity in mind using [ZMK](https://zmk.d
 
 #### Steps
 
+1. Place the encoder in the place of inner-most thumb key.
+
+2. Bend the support legs to make is stable while soldering.
+
+3. Solder the 5 legs
+
+4. Take a notice of jumper pads next to it; solder the middle pad with the pad marked as `E`.
+
 # Firmware
 
 You can find [ZMK](https://zmk.dev/) firmware [here](https://github.com/keeb-it/zmk-keyboards/tree/main/boards/shields/acorn)
