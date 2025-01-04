@@ -82,7 +82,7 @@ The diode has specific markings to indicate its orientation. The side with the `
 
 6. Finally complete soldering all the diodes. 42 diodes in total.
 
-### MCU
+### MCU & Socket
 
 | Without MCU | With MCU |
 |---|---|
@@ -95,7 +95,7 @@ The diode has specific markings to indicate its orientation. The side with the `
 
 #### Steps
 
-**Sockets**
+##### **Sockets**
 
 1. Start with soldering all the jumper pads on the backside.
 
