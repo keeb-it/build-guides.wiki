@@ -95,6 +95,8 @@ The diode has specific markings to indicate its orientation. The side with the `
 
 #### Steps
 
+**Sockets**
+
 1. Start with soldering all the jumper pads on the backside.
 
 ![IMG_20241128_183738](https://github.com/user-attachments/assets/4aa5c27e-2d7d-4bdf-aa39-14235b33ffa9)
@@ -110,6 +112,29 @@ The diode has specific markings to indicate its orientation. The side with the `
 4. Repeat the same with the other side and the other half.
 
 ![IMG_20241128_200236](https://github.com/user-attachments/assets/02ac9d01-ac3b-46dd-b662-d13e4c869a11)
+
+##### **MCU**
+
+1. Put Kapton Tape over sockets. _It will prevent solder from seeping through holes and preventing MCU from permanently soldered to sockets_.
+
+![IMG_20241207_162625](https://github.com/user-attachments/assets/0443911f-4726-4a2d-ac25-ee09dce97005)
+
+2. Prepare your pin (headers). _I am using 23 Gauge (0.61mm) brass wire, cut into 7-8mm length_.
+
+| ![IMG_20241207_162849](https://github.com/user-attachments/assets/88660c39-8ce1-42b7-b1df-5073fcfc41d8) | ![IMG_20241207_163343](https://github.com/user-attachments/assets/5f4976c4-db03-4262-8d47-f12495bd561e) |
+|-----|-----|
+
+3. Insert the pins into sockets.
+
+![IMG_20241207_210449](https://github.com/user-attachments/assets/93f43a0d-5d1f-49ea-88d1-b32c3d3a3d56)
+
+4. Place the MCU over pins. Make sure the pins are aligned with GPIO holes.
+
+![IMG_20241207_210421](https://github.com/user-attachments/assets/3adf6f8a-e59d-4b02-9e5c-a3aaa583787f)
+
+5. Finally solder the pins coming out. Make sure to prevent any shorts.
+
+![IMG_20241207_174405](https://github.com/user-attachments/assets/a7442053-e789-4785-8362-2acf570dfd86)
 
 ### Testing
 
